@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "patient_level_data_in_public_package": false,
+  "model_refitted": false,
+  "training_or_external_data_copied": false,
+  "published_rds_whitelists": {
+    "M3": [
+      "num.trees",
+      "child.nodeIDs",
+      "split.varIDs",
+      "split.values",
+      "is.ordered",
+      "chf",
+      "unique.death.times",
+      "independent.variable.names",
+      "treetype"
+    ],
+    "M4": [
+      "initF",
+      "trees",
+      "c.splits",
+      "distribution",
+      "num.classes",
+      "n.trees",
+      "var.names",
+      "var.type",
+      "var.levels"
+    ]
+  },
+  "removed_or_excluded": [
+    "patient IDs",
+    "raw input rows",
+    "individual follow-up or event status",
+    "patient survival or CHF matrices",
+    "training row indexes",
+    "formula environments",
+    "fit diagnostics",
+    "full model bundles"
+  ],
+  "retained": [
+    "frozen coefficients and standardization",
+    "tree split structure",
+    "aggregate terminal-node cumulative hazards",
+    "monthly baseline cumulative hazards",
+    "ensemble weights and calibration"
+  ],
+  "monthly_export": "Original step functions sampled at 0:36 months; no fitting or interpolation. Exact event-time vectors are not published.",
+  "validation": "Matched all six components and CRM against saved native predictions for the 400 development and 126 external patients; only aggregate maximum errors retained.",
+  "safeguards_passed": [
+    "one-row prediction",
+    "reordered columns",
+    "unused columns ignored",
+    "missing input rejected",
+    "NA rejected",
+    "binary coding rejected"
+  ],
+  "max_absolute_prediction_difference": 2.38697950294409e-15,
+  "privacy_scope": "No individual records or per-patient output are included. Fitted trees and aggregate hazards remain derived from development data; no differential privacy guarantee is claimed.",
+  "command_line_smoke_test": {
+    "artificial_input_only": true,
+    "passed": true,
+    "overwrite_rejected": true,
+    "output_comparison_tolerance": 1e-12
+  }
+}

@@ -1,0 +1,14 @@
+"file","parse_ok","numeric_literals_equal","nonstring_token_types_equal","original_English_symbols_operators_equal"
+"R/common_v2.R",TRUE,TRUE,TRUE,TRUE
+"R/delivery_v2.R",TRUE,TRUE,TRUE,TRUE
+"R/finalize_v2.R",TRUE,TRUE,TRUE,TRUE
+"R/first_round_snapshot/common.R",TRUE,TRUE,TRUE,TRUE
+"R/first_round_snapshot/model_adapters.R",TRUE,TRUE,TRUE,TRUE
+"R/first_round_snapshot/screening.R",TRUE,TRUE,TRUE,TRUE
+"R/inference_reports_v2.R",TRUE,TRUE,TRUE,TRUE
+"R/model_adapters_v2.R",TRUE,TRUE,TRUE,TRUE
+"R/nested_pipeline_v2.R",TRUE,TRUE,TRUE,TRUE
+"R/predict_v2.R",TRUE,TRUE,TRUE,TRUE
+"R/search_space_v2.R",TRUE,TRUE,TRUE,TRUE
+"R/setup_v2.R",TRUE,TRUE,TRUE,TRUE
+"R/worker_v2.R",TRUE,TRUE,TRUE,TRUE

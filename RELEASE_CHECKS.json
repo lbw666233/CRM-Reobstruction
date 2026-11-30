@@ -1,0 +1,154 @@
+{
+  "release_date": "2026-11-30",
+  "language": "English",
+  "archive_paths_ascii": true,
+  "text_files_cjk_scan": "passed",
+  "private_absolute_path_scan": "passed",
+  "original_four_csv_files_included": false,
+  "patient_rows_outcomes_or_predictions_copied": false,
+  "serialized_model_assets": [
+    "frozen_prediction/model_assets/M3_rsf_monthly_forest.rds",
+    "frozen_prediction/model_assets/M4_gbm_cox_trees.rds"
+  ],
+  "frozen_prediction_files_unchanged": [
+    "frozen_prediction/asset_audit.json",
+    "frozen_prediction/input_dictionary.csv",
+    "frozen_prediction/input_template.csv",
+    "frozen_prediction/model_assets/M1_xgb_aft.json",
+    "frozen_prediction/model_assets/M3_rsf_monthly_forest.rds",
+    "frozen_prediction/model_assets/M4_gbm_cox_trees.rds",
+    "frozen_prediction/model_assets/model_specification.json",
+    "frozen_prediction/model_assets/SHA256SUMS",
+    "frozen_prediction/predict_crm.R",
+    "frozen_prediction/README.md",
+    "frozen_prediction/run_prediction.R",
+    "frozen_prediction/synthetic_smoke_test.R",
+    "frozen_prediction/tested_versions.csv",
+    "frozen_prediction/verification_summary.csv"
+  ],
+  "r_checks": {
+    "r_files_parsed": 21,
+    "artificial_rows": 4,
+    "frozen_prediction_max_absolute_difference": 0,
+    "frozen_component_max_absolute_difference": 0,
+    "monthly_probability_and_monotonicity_checks": "passed",
+    "column_order_and_extra_columns": "passed",
+    "one_row_prediction": "passed",
+    "missing_nonfinite_and_binary_validation": "passed",
+    "serialized_assets_english_strings": "passed",
+    "serialized_assets_field_whitelists": "passed",
+    "model_training_run": false,
+    "patient_data_used_for_release_tests": false
+  },
+  "fixed_configuration_checks_passed": 15,
+  "development_source_checks_passed": 13,
+  "development_source_provenance_verified": true,
+  "csv_inventory": [
+    {
+      "file": "development_source/validation_checks.csv",
+      "data_rows": 13,
+      "columns": [
+        "file",
+        "parse_ok",
+        "numeric_literals_equal",
+        "nonstring_token_types_equal",
+        "original_English_symbols_operators_equal"
+      ]
+    },
+    {
+      "file": "fixed_refit/metadata/package_versions.csv",
+      "data_rows": 7,
+      "columns": [
+        "package",
+        "version"
+      ]
+    },
+    {
+      "file": "fixed_refit/validation/configuration_checks.csv",
+      "data_rows": 15,
+      "columns": [
+        "check",
+        "pass",
+        "scope"
+      ]
+    },
+    {
+      "file": "fixed_refit/validation/R_parse_validation.csv",
+      "data_rows": 5,
+      "columns": [
+        "file",
+        "parsed",
+        "R_version"
+      ]
+    },
+    {
+      "file": "frozen_prediction/input_dictionary.csv",
+      "data_rows": 27,
+      "columns": [
+        "id",
+        "original_variable",
+        "center",
+        "scale",
+        "binary_unchanged",
+        "unit_or_scale",
+        "components"
+      ]
+    },
+    {
+      "file": "frozen_prediction/input_template.csv",
+      "data_rows": 0,
+      "columns": [
+        "Ascites",
+        "HCT",
+        "IBIL",
+        "Cr",
+        "Liver cirrhosis",
+        "Thrombosis",
+        "exponential_glszm_ZoneVariance_liver",
+        "lbp_3D_m1_firstorder_Median_liver",
+        "wavelet_HHH_firstorder_Median_liver",
+        "wavelet_HHL_glszm_LargeAreaLowGrayLevelEmphasis_liver",
+        "wavelet_HLH_firstorder_Kurtosis_liver",
+        "wavelet_HLH_firstorder_Skewness_liver",
+        "wavelet_HLH_glszm_LargeAreaHighGrayLevelEmphasis_liver",
+        "wavelet_LHH_glcm_ClusterShade_liver",
+        "wavelet_LHL_ngtdm_Strength_liver",
+        "lbp_3D_k_glrlm_RunVariance_spleen",
+        "log_sigma_2_0_mm_3D_gldm_LargeDependenceLowGrayLevelEmphasis_spleen",
+        "log_sigma_3_0_mm_3D_glcm_Idmn_spleen",
+        "logarithm_glszm_LargeAreaLowGrayLevelEmphasis_spleen",
+        "square_gldm_DependenceVariance_spleen",
+        "square_gldm_LargeDependenceEmphasis_spleen",
+        "wavelet_HHH_glszm_LargeAreaEmphasis_spleen",
+        "wavelet_HHH_glszm_ZoneVariance_spleen",
+        "wavelet_HHL_firstorder_Median_spleen",
+        "wavelet_HHL_glrlm_GrayLevelNonUniformityNormalized_spleen",
+        "wavelet_HLL_glszm_LowGrayLevelZoneEmphasis_spleen",
+        "wavelet_LLH_glcm_ClusterShade_spleen"
+      ]
+    },
+    {
+      "file": "frozen_prediction/tested_versions.csv",
+      "data_rows": 5,
+      "columns": [
+        "package",
+        "version"
+      ]
+    },
+    {
+      "file": "frozen_prediction/verification_summary.csv",
+      "data_rows": 14,
+      "columns": [
+        "cohort",
+        "component",
+        "n_rows",
+        "max_absolute_difference",
+        "tolerance",
+        "pass"
+      ]
+    }
+  ],
+  "full_training_or_nested_search_rerun": false,
+  "github_upload_performed": false,
+  "scope": "English packaging, source adaptation and prediction checks only. Historical verification summaries retain their original provenance."
+}

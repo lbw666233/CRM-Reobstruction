@@ -1,0 +1,17 @@
+# Usage: Rscript frozen_prediction/run_prediction.R input.csv output_prefix
+args <- commandArgs(trailingOnly = TRUE)
+if (length(args) != 2L) stop("Usage: Rscript run_prediction.R input.csv output_prefix")
+script_arg <- grep("^--file=", commandArgs(trailingOnly = FALSE), value = TRUE)
+if (length(script_arg) != 1L) stop("Run this entry point using Rscript.")
+script_dir <- dirname(normalizePath(sub("^--file=", "", script_arg), winslash = "/", mustWork = TRUE))
+source(file.path(script_dir, "predict_crm.R"), encoding = "UTF-8")
+output_paths <- paste0(args[2], c("_survival_monthly.csv", "_risk_12_36_months.csv"))
+if (any(file.exists(output_paths))) stop("Output already exists; select a different output_prefix.")
+if (!dir.exists(dirname(args[2]))) stop("The output directory does not exist.")
+input <- read.csv(args[1], check.names = FALSE, stringsAsFactors = FALSE, fileEncoding = "UTF-8-BOM")
+model <- crm_load_model(file.path(script_dir, "model_assets"))
+prediction <- crm_predict(input, model)
+write.csv(data.frame(row_number = seq_len(nrow(input)), prediction$survival, check.names = FALSE),
+          output_paths[1], row.names = FALSE, fileEncoding = "UTF-8")
+write.csv(prediction$risk, output_paths[2], row.names = FALSE, fileEncoding = "UTF-8")
+cat("Saved predictions for", nrow(input), "rows. No model was fitted or updated.\n")

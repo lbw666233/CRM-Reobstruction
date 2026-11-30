@@ -1,0 +1,15 @@
+"cohort","component","n_rows","max_absolute_difference","tolerance","pass"
+"Training","M1",400,0,1e-10,TRUE
+"Training","M2",400,0,1e-10,TRUE
+"Training","M3",400,0,1e-10,TRUE
+"Training","M4",400,0,1e-10,TRUE
+"Training","M5",400,2.38697950294409e-15,1e-10,TRUE
+"Training","M6",400,0,1e-10,TRUE
+"Training","CRM",400,6.66133814775094e-16,1e-10,TRUE
+"External","M1",126,0,1e-10,TRUE
+"External","M2",126,0,1e-10,TRUE
+"External","M3",126,0,1e-10,TRUE
+"External","M4",126,0,1e-10,TRUE
+"External","M5",126,1.94289029309402e-15,1e-10,TRUE
+"External","M6",126,0,1e-10,TRUE
+"External","CRM",126,6.66133814775094e-16,1e-10,TRUE

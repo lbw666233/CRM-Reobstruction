@@ -1,0 +1,67 @@
+[
+  {
+    "english_relative_path": "R/common_v2.R",
+    "historical_source_sha256": "b198b8b3dbcbe45084e5cb079635761846f99bce37431743db1553b798a06e22",
+    "english_source_sha256": "3b340cbbc4dab8009268bb31ab46b482a227ec305fb5bbb153fa25aaa77dcc4f"
+  },
+  {
+    "english_relative_path": "R/delivery_v2.R",
+    "historical_source_sha256": "7e3b72d89e30d0529c5e23e8bf5860eb69c8ba639138dd4df60094994ebf5d7d",
+    "english_source_sha256": "6086bd3f29780855ad81b3285218c9bdb7efbc188efe7b1ecf0b7954cf179ead"
+  },
+  {
+    "english_relative_path": "R/inference_reports_v2.R",
+    "historical_source_sha256": "1fca249343df1e1d493e9ba439bdd0f92d0823efd8afeaa3626dc9d81d71c215",
+    "english_source_sha256": "5d2d683d58bb3ed0db0b1172d9c3d5add1a5cfd4dacd9c1c5690a17e3b1b112d"
+  },
+  {
+    "english_relative_path": "R/model_adapters_v2.R",
+    "historical_source_sha256": "64b695d343073843909cba327f5ebc0748b4adc2a62af92036e72a57cd6ae386",
+    "english_source_sha256": "212ac7d6fa02ecfcf5d2ec92161959e5132253cce03cc2a8f365d90d189f219e"
+  },
+  {
+    "english_relative_path": "R/nested_pipeline_v2.R",
+    "historical_source_sha256": "7dc22f40d7e392cb000c056f41514d31953d610ae8e2cbd76c31ca47509adcdc",
+    "english_source_sha256": "ee50b9ec2f614a58306cb4d4ff04676e64109d4ae3fe18a3e5b2416fc5a07ef1"
+  },
+  {
+    "english_relative_path": "R/predict_v2.R",
+    "historical_source_sha256": "acd93fe9c71aead02d498091b0d3d069db24bdb3eabb51e495fe5426f4b9fc7e",
+    "english_source_sha256": "00427f758ebf7a5381500a6be687cd589942213f6482d7d7131800458b7a6719"
+  },
+  {
+    "english_relative_path": "R/search_space_v2.R",
+    "historical_source_sha256": "0a5d805b8faef0dbbc9f84d429666bd957d28cae0946d3d31e418d5e7931e259",
+    "english_source_sha256": "5b075946394f5a3062fad82d7b6760ac5e285a950b534aa8dfacb461cfda94fb"
+  },
+  {
+    "english_relative_path": "R/worker_v2.R",
+    "historical_source_sha256": "ebfaa37aa451669267fc40c0bcd0f43bc38f933ce19573382825587c204fb094",
+    "english_source_sha256": "2f7d92ba924f6adbe9d7b8621ae89fd48058ac2c486261c929e10411a2ff8284"
+  },
+  {
+    "english_relative_path": "R/setup_v2.R",
+    "historical_source_sha256": "507664857cb9e2cf66bb8ed17e5f1173290471850430caac8105bae67457e57c",
+    "english_source_sha256": "4dd41b0ae68b5cc880adb82a59412a728c55ad23a8e769942851d37b57297257"
+  },
+  {
+    "english_relative_path": "R/finalize_v2.R",
+    "historical_source_sha256": "d7d3aa09b23296ba8ab2f53e838e666adfd94c55b1e5d39bddc4ddf97bdb5329",
+    "english_source_sha256": "bd394d16a710f2e92a8c2f55ffc619d129039f7080a54358f1da74df56343a08"
+  },
+  {
+    "english_relative_path": "R/first_round_snapshot/common.R",
+    "historical_source_sha256": "1f20b020c99249eb2d1ab6f7a5c199ceccbd5572c98678d7879b460f173d374c",
+    "english_source_sha256": "984b2b522cb16a644e5859785e610474cca6e70843fb7ad7a0c26010848f609e"
+  },
+  {
+    "english_relative_path": "R/first_round_snapshot/model_adapters.R",
+    "historical_source_sha256": "7d345dc29729591260fc70777f227bbaad8a563b0ebdbc32da999064d063a7aa",
+    "english_source_sha256": "78892fcf181f0dd0ae7e95b3d6e286ad274bb874b5739051758c96289501e1f4"
+  },
+  {
+    "english_relative_path": "R/first_round_snapshot/screening.R",
+    "historical_source_sha256": "77c7e2c9f8a07eb8909eadf6a038755f18b10766b38bcdd8ace77ac1b3885a2f",
+    "english_source_sha256": "60f2433594be824e7cdc21ced4a1487fa872f29ab3b356f4840026ba934964d1"
+  }
+]

@@ -1,0 +1,6 @@
+"package","version"
+"R","4.4.2"
+"jsonlite","2.0.0"
+"xgboost","3.2.1.1"
+"ranger","0.17.0"
+"gbm","2.2.3"
