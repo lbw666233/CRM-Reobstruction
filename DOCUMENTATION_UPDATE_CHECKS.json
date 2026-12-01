@@ -1,0 +1,30 @@
+{
+  "prepared_date": "2026-12-01",
+  "proposed_release": "v1.0.1",
+  "status": "prepared locally; not published by this update process",
+  "base_repository": "https://github.com/lbw666233/CRM-Reobstruction",
+  "base_commit": "c0a9e3edc9dac7aee08d751bcf2fc81ad37527a6",
+  "scope": "Documentation, descriptive time-origin metadata, restoration of three missing gitignore files, and checksum maintenance only.",
+  "confirmed_time_origin": "first successful endovascular recanalization",
+  "time_origin_confirmed_by_study_author": true,
+  "all_42_base_files_matched_remote_git_blob_hashes": true,
+  "model_specification_identical_except_time_origin": true,
+  "all_R_source_files_byte_identical": true,
+  "R_source_file_count": 21,
+  "serialized_and_tree_model_assets_byte_identical": [
+    "frozen_prediction/model_assets/M1_xgb_aft.json",
+    "frozen_prediction/model_assets/M3_rsf_monthly_forest.rds",
+    "frozen_prediction/model_assets/M4_gbm_cox_trees.rds"
+  ],
+  "restored_files_matched_v1_0_0_manifest": [
+    ".gitignore",
+    "development_source/.gitignore",
+    "fixed_refit/.gitignore"
+  ],
+  "historical_RELEASE_CHECKS_preserved": true,
+  "new_prediction_execution_performed": false,
+  "new_model_training_performed": false,
+  "patient_data_used": false,
+  "clinical_validation_performed": false,
+  "note": "The prediction implementation does not read time_origin. Changing this descriptive field does not change numerical predictions. This update does not resolve source-data unit, feature-provenance, or clinical-calibration questions."
+}

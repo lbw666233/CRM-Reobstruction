@@ -831,7 +831,7 @@
     "type": "power_hazard"
   },
   "time_unit": "month",
-  "time_origin": "first clinical presentation",
+  "time_origin": "first successful endovascular recanalization",
   "supported_horizon": [
     0,
     36

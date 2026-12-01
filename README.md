@@ -1,8 +1,8 @@
 # Clinical-radiomic ensemble model (CRM)
 
-**User guide and code map.** This repository contains the frozen final model, a fixed-specification refitting entry point, and the development source for a survival model predicting re-obstruction. Time is measured in months since initial clinical presentation. The supported prediction grid is 0 to 36 months.
+**User guide and code map.** This repository contains the frozen final model, a fixed-specification refitting entry point, and the development source for a survival model predicting re-obstruction. Time is measured in months from the first successful endovascular recanalization. The supported prediction grid is 0 to 36 months.
 
-Prepared on 30 November 2026. This is a local release package; creating this package does not publish it to GitHub.
+The initial public release was v1.0.0, published on 30 November 2026. A documentation and time-origin metadata correction was prepared on 1 December 2026. This correction does not change the study follow-up values, fitted numerical parameters, or prediction code. See [CHANGELOG.md](CHANGELOG.md) and [DOCUMENTATION_UPDATE_CHECKS.json](DOCUMENTATION_UPDATE_CHECKS.json).
 
 ## 1. Choose what you want to do
 
@@ -101,7 +101,7 @@ The original analysis used explicit seeds: **20261116 for the first round** and 
 
 A fixed seed alone is not a complete reproducibility guarantee. Package versions, thread settings, input values/column order, and source/context hashes also matter. This release translates source paths, messages and labels to English. The historical development workflow incorporates source hashes into task identities and some derived seeds, so rerunning the translated search can follow a different random path. It is an inspectable English adaptation, not a claim that the entire historical search has been rerun identically.
 
-The frozen prediction code and model assets are preserved from the previously verified export. Applying them does not repeat the stochastic training or model-selection process. The fixed-refit entry preserves the six recorded training seeds, but it does not rerun feature selection, nested validation, weight optimization or calibration fitting.
+The frozen prediction code and numerical model parameters are preserved from the previously verified export; only the descriptive time-origin metadata has been corrected. Applying them does not repeat the stochastic training or model-selection process. The fixed-refit entry preserves the six recorded training seeds, but it does not rerun feature selection, nested validation, weight optimization or calibration fitting.
 
 ## 6. What is included, and what is private
 
@@ -128,6 +128,6 @@ The old `docs/` directory contained manuscript figures and explanatory attachmen
 
 The original frozen export was compared with saved native predictions for 400 development and 126 external observations across all six components and all 37 time points. Only aggregate discrepancies are supplied in `frozen_prediction/verification_summary.csv`: maximum CRM difference approximately 6.66e-16 and maximum component difference approximately 2.39e-15. These were prediction-equivalence checks, not retraining or new clinical validation.
 
-The release checks are recorded in [RELEASE_CHECKS.json](RELEASE_CHECKS.json). They cover package language/privacy scope, R syntax, preserved frozen assets, preserved numeric refit specifications and artificial-input prediction checks. No full development search or model refitting was performed to prepare this release. `SHA256SUMS.txt` lists checksums of the release files, excluding the checksum file itself.
+The historical release checks from 30 November 2026 are recorded in [RELEASE_CHECKS.json](RELEASE_CHECKS.json). Checks for the documentation and metadata correction are recorded separately in [DOCUMENTATION_UPDATE_CHECKS.json](DOCUMENTATION_UPDATE_CHECKS.json). The historical checks covered package language/privacy scope, R syntax, preserved frozen assets, preserved numeric refit specifications and artificial-input prediction checks. No full development search or model refitting was performed to prepare the original release. The present documentation checks are limited to file and metadata comparisons and checksum verification; no new prediction execution or model training was performed. `SHA256SUMS.txt` lists checksums of the release files, excluding the checksum file itself.
 
 This package reproduces a saved model and documents its development. It does not establish compatibility with a new population, supply new performance estimates, or remove the limitations of the original study.
